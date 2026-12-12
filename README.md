@@ -40,7 +40,7 @@ Mientras graba, la fila muestra "Grabando...". Si algo falla (micrófono ocupado
 
 ## Ajustes
 
-Se cambian desde el menú `/config` de Claude Code.
+Funcionan con sus valores por defecto: no hace falta configurar nada. Al instalar, Claude Code avisa que hay ajustes sin definir; es solo informativo. Para cambiarlos, ejecuta `/plugin configure dictado@matias-allende` o instala con `--config CLAVE=VALOR`.
 
 | Ajuste | Valor por defecto | Para qué sirve |
 |---|---|---|
