@@ -1,0 +1,57 @@
+{
+  "name": "dictado",
+  "version": "0.2.0",
+  "description": "Botón Dictar sobre el prompt de Claude Code: graba el micrófono, transcribe con whisper local y escribe el texto en el prompt. Windows; el audio no sale del equipo.",
+  "author": {
+    "name": "Matías Allende"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mod",
+    "dictado",
+    "voz",
+    "whisper",
+    "transcripción"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "microfono": {
+      "type": "string",
+      "title": "Micrófono",
+      "description": "Nombre exacto del dispositivo de audio de Windows (ver: ffmpeg -list_devices true -f dshow -i dummy). Vacío: usa el primero disponible.",
+      "default": ""
+    },
+    "modelo": {
+      "type": "string",
+      "title": "Modelo de whisper",
+      "description": "Más grande es más preciso y más lento en CPU. small es el equilibrio probado.",
+      "default": "small",
+      "options": [
+        "tiny",
+        "base",
+        "small",
+        "medium"
+      ]
+    },
+    "idioma": {
+      "type": "string",
+      "title": "Idioma del dictado",
+      "description": "Código ISO 639-1 del idioma que hablas (es, en, pt, fr...).",
+      "default": "es"
+    },
+    "python": {
+      "type": "string",
+      "title": "Comando de Python",
+      "description": "Ejecutable de Python donde está instalado openai-whisper.",
+      "default": "python"
+    },
+    "diccionario": {
+      "type": "string",
+      "title": "Diccionario propio (opcional)",
+      "description": "Ruta de un JSON con correcciones propias: {\"mal oido\": \"correcto\"}. Una clave que empieza con re: es una expresion regular.",
+      "default": ""
+    }
+  },
+  "homepage": "https://github.com/matias00allende/dictado-claude-code",
+  "repository": "https://github.com/matias00allende/dictado-claude-code"
+}

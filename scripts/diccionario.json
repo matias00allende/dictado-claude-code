@@ -1,0 +1,4 @@
+{
+  "_nota": "Correcciones fijas aplicadas al texto transcrito. Clave literal: palabra o frase mal oida -> forma correcta (sin distinguir mayusculas). Clave que empieza con re: es una expresion regular y el reemplazo puede usar \\1 \\2. Las reglas propias van en un archivo aparte (ajuste 'diccionario').",
+  "re:\\b([01]?\\d|2[0-3])[ .]([0-5]\\d) (horas?)\\b": "\\1:\\2 \\3"
+}
